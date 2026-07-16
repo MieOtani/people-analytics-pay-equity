@@ -1,1 +1,1 @@
-# people-analytics-pay-equity
+# Pay Gap in Seniority Levels Analysis
