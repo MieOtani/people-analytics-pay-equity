@@ -116,19 +116,13 @@ Potential outcomes include:
 
 ### Pivot Table Analysis
 
-> *(Insert screenshot of your Pivot Table here)*
-
-Example:
-
-```
-![Pivot Table Analysis](images/pivot-analysis.png)
-```
+> ![](pay_gap_seniority_level_analysis/pay_gap_level.png)
 
 ---
 
 ## Example Analysis
 
-The Pivot Table below illustrates the compensation comparison conducted for Intermediate-level employees.
+The Pivot Table above illustrates the compensation comparison conducted for Intermediate-level employees.
 
 Key observation:
 - Female Content Writers earned approximately **35% less** than male employees in the same role, representing the largest observed pay gap within the dataset.
